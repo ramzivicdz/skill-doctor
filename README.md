@@ -1,3 +1,5 @@
+![Skill Doctor](assets/banner.png)
+
 # Skill Doctor 🩺
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -37,6 +39,8 @@ A skill pack is not free just because it is open source:
 5. **Install à la carte** — only what serves your current projects.
    The rest stays out, listed, reversible. **Nothing is deleted.**
 6. **Verify** — before/after counts, one real test per installed skill.
+
+![How it works](assets/how-it-works.png)
 
 ## Is it safe? What it does NOT do
 
