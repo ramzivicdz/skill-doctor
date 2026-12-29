@@ -1,3 +1,5 @@
+![Skill Doctor](assets/banner.png)
+
 # Skill Doctor 🩺
 
 [![Licence : MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -40,6 +42,9 @@ Un pack de skills n'est pas gratuit juste parce qu'il est open source :
 5. **Installation à la carte** — seulement ce qui sert à tes projets
    actuels. Le reste reste dehors, listé, réversible. **Rien n'est supprimé.**
 6. **Vérification** — comptes avant/après, un vrai test par skill installé.
+
+
+![How it works](assets/how-it-works.png)
 
 ## C'est sûr ? Ce qu'il ne fait PAS
 
